@@ -1,0 +1,55 @@
+name,ip,os,vcpus,memory_gb,tags
+crm-web-01,10.0.0.1,Microsoft Windows Server 2022 (64-bit),4,8,
+crm-web-02,10.0.0.2,Microsoft Windows Server 2022 (64-bit),4,64,
+crm-web-03,10.0.0.3,Microsoft Windows Server 2022 (64-bit),8,64,
+crm-app-01,10.0.0.4,Microsoft Windows Server 2022 (64-bit),2,32,
+crm-app-02,10.0.0.5,Microsoft Windows Server 2022 (64-bit),8,64,
+crm-app-03,10.0.0.6,Microsoft Windows Server 2022 (64-bit),4,16,
+crm-db-01,10.0.0.7,Oracle Linux 8,4,32,
+crm-db-02,10.0.0.8,Oracle Linux 8,8,16,app=crm;tier=db
+billing-app-01,10.0.0.9,Oracle Linux 8,8,32,
+billing-app-02,10.0.0.10,Oracle Linux 8,16,16,
+billing-app-03,10.0.0.11,Oracle Linux 8,16,64,
+hr-db-01,10.0.0.12,Oracle Linux 8,16,64,
+hr-db-02,10.0.0.13,Oracle Linux 8,16,64,
+hr-db-03,10.0.0.14,Oracle Linux 8,8,16,
+portal-db-01,10.0.0.15,Oracle Linux 8,16,32,
+portal-db-02,10.0.0.16,Oracle Linux 8,16,32,
+portal-db-03,10.0.0.17,Oracle Linux 8,2,32,
+ledger-web-01,10.0.0.18,Oracle Linux 8,4,8,
+ledger-app-01,10.0.0.19,Oracle Linux 8,4,16,
+ledger-app-02,10.0.0.20,Oracle Linux 8,2,64,
+ledger-db-01,10.0.0.21,Oracle Linux 8,8,16,app=ledger;tier=db
+orders-app-01,10.0.0.22,Microsoft Windows Server 2022 (64-bit),2,32,app=orders;tier=app
+orders-db-01,10.0.0.23,Oracle Linux 8,4,16,app=orders;tier=db
+orders-db-02,10.0.0.24,Oracle Linux 8,2,64,
+orders-db-03,10.0.0.25,Oracle Linux 8,4,16,
+catalog-web-01,10.0.0.26,Oracle Linux 8,16,8,
+catalog-app-01,10.0.0.27,Oracle Linux 8,2,32,
+catalog-app-02,10.0.0.28,Oracle Linux 8,4,64,
+catalog-app-03,10.0.0.29,Oracle Linux 8,2,32,
+catalog-db-01,10.0.0.30,Oracle Linux 8,4,64,app=catalog;tier=db
+search-app-01,10.0.0.31,Microsoft Windows Server 2022 (64-bit),16,8,
+search-app-02,10.0.0.32,Microsoft Windows Server 2022 (64-bit),4,8,
+search-app-03,10.0.0.33,Microsoft Windows Server 2022 (64-bit),4,16,
+payments-app-01,10.0.0.34,Oracle Linux 8,4,64,
+payments-db-01,10.0.0.35,Oracle Linux 8,4,32,
+claims-web-01,10.0.0.36,Oracle Linux 8,16,16,app=claims;tier=web
+claims-web-02,10.0.0.37,Oracle Linux 8,2,16,app=claims;tier=web
+claims-app-01,10.0.0.38,Oracle Linux 8,4,16,app=claims;tier=app
+fleet-web-01,10.0.0.39,Microsoft Windows Server 2022 (64-bit),16,16,
+fleet-web-02,10.0.0.40,Microsoft Windows Server 2022 (64-bit),4,64,
+fleet-web-03,10.0.0.41,Microsoft Windows Server 2022 (64-bit),2,8,
+fleet-web-04,10.0.0.42,Microsoft Windows Server 2022 (64-bit),4,8,
+fleet-app-01,10.0.0.43,Microsoft Windows Server 2022 (64-bit),2,32,
+fleet-app-02,10.0.0.44,Microsoft Windows Server 2022 (64-bit),8,32,
+fleet-app-03,10.0.0.45,Microsoft Windows Server 2022 (64-bit),16,8,app=fleet;tier=app
+fleet-app-04,10.0.0.46,Microsoft Windows Server 2022 (64-bit),4,8,app=fleet;tier=app
+fleet-db-01,10.0.0.47,Oracle Linux 8,16,64,app=fleet;tier=db
+fleet-db-02,10.0.0.48,Oracle Linux 8,2,8,
+fleet-db-03,10.0.0.49,Oracle Linux 8,8,32,
+fleet-db-04,10.0.0.50,Oracle Linux 8,2,16,
+audit-app-01,10.0.0.51,Microsoft Windows Server 2022 (64-bit),8,64,app=audit;tier=app
+audit-app-02,10.0.0.52,Microsoft Windows Server 2022 (64-bit),8,8,
+audit-app-03,10.0.0.53,Microsoft Windows Server 2022 (64-bit),8,64,app=audit;tier=app
+audit-app-04,10.0.0.54,Microsoft Windows Server 2022 (64-bit),2,8,

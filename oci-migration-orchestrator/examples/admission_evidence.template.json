@@ -1,0 +1,13 @@
+[
+  {
+    "plan_id": "REPLACE: plan_id printed by the dry run",
+    "wave": 1,
+    "observed_at": "REPLACE: ISO 8601 with timezone, e.g. 2026-10-21T15:04:05Z",
+    "checks": [
+      {"name": "capacity", "passed": false, "observer": "REPLACE: who looked",
+       "source_ref": "REPLACE: ticket / dashboard / record that shows it"},
+      {"name": "application_health", "passed": false, "observer": "REPLACE", "source_ref": "REPLACE"},
+      {"name": "rollback_rehearsal", "passed": false, "observer": "REPLACE", "source_ref": "REPLACE"}
+    ]
+  }
+]

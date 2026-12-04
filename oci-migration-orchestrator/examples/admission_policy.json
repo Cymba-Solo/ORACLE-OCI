@@ -1,0 +1,4 @@
+{
+  "required_checks": ["capacity", "application_health", "rollback_rehearsal"],
+  "max_age_seconds": 900
+}

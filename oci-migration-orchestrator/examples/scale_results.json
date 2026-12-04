@@ -1,0 +1,103 @@
+{
+ "A_measured": [
+  {
+   "vms": 1034,
+   "apps": 230,
+   "placed": 981,
+   "refused": 53,
+   "waves": 14,
+   "mutual_groups": 10,
+   "planning_seconds": 0.009,
+   "discovery_seconds": 0.079
+  },
+  {
+   "vms": 10451,
+   "apps": 2300,
+   "placed": 9893,
+   "refused": 558,
+   "waves": 105,
+   "mutual_groups": 95,
+   "planning_seconds": 0.087,
+   "discovery_seconds": 1.011
+  },
+  {
+   "vms": 51779,
+   "apps": 11500,
+   "placed": 48951,
+   "refused": 2828,
+   "waves": 480,
+   "mutual_groups": 514,
+   "planning_seconds": 0.55,
+   "discovery_seconds": null
+  }
+ ],
+ "B_simulated": [
+  {
+   "mode": "fixed 32 workers",
+   "vms_in_inventory": 1032,
+   "apps_blocked": 120,
+   "vms_moved_by_plan": 490,
+   "waves": 8,
+   "waves_succeeded": 0,
+   "waves_failed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "api_calls_served": 1207,
+   "http_429": 1273,
+   "peak_in_flight": 4,
+   "duplicates": 0,
+   "live_instances": 0,
+   "journal_intact": true,
+   "wall_seconds": 4.22
+  },
+  {
+   "mode": "fixed 4 workers",
+   "vms_in_inventory": 1032,
+   "apps_blocked": 120,
+   "vms_moved_by_plan": 490,
+   "waves": 8,
+   "waves_succeeded": 8,
+   "waves_failed": [],
+   "api_calls_served": 1482,
+   "http_429": 0,
+   "peak_in_flight": 4,
+   "duplicates": 0,
+   "live_instances": 490,
+   "journal_intact": true,
+   "wall_seconds": 2.65
+  },
+  {
+   "mode": "adaptive limiter (32 workers)",
+   "vms_in_inventory": 1032,
+   "apps_blocked": 120,
+   "vms_moved_by_plan": 490,
+   "waves": 8,
+   "waves_succeeded": 8,
+   "waves_failed": [],
+   "api_calls_served": 1482,
+   "http_429": 203,
+   "peak_in_flight": 4,
+   "duplicates": 0,
+   "live_instances": 490,
+   "journal_intact": true,
+   "wall_seconds": 2.5,
+   "limiter_peak": 7
+  }
+ ],
+ "C_modeled": {
+  "api_calls_per_vm": 3.02,
+  "hours_for_10k_vms_at_requests_per_second": {
+   "5": 1.68,
+   "10": 0.84,
+   "20": 0.42
+  },
+  "note": "MODELED: call count from Part B divided by an assumed sustained request rate; real OCI provisioning time per instance, not request rate, will often dominate."
+ }
+}

@@ -1,0 +1,50 @@
+== 1 Discovery ==
+54 VMs -> 12 apps; app evidence {'name': 41, 'tag': 13}; tier evidence {'default': 6, 'ports': 35, 'tag': 13}
+dependencies: 10 high-confidence, 2 low-confidence; external 1; infrastructure traffic excluded ['123 (NTP)', '22 (SSH)', '53 (DNS)', '9100 (node exporter)']
+flagged for review: 16 VMs
+reviewer merged 0 VMs back into their named app
+review: {'accepted': 10, 'rejected': 2, 'unreviewed_kept': 0, 'reviewed_by': 'demo reviewer (stand-in)'}
+
+== 2 Factory + agent ==
+{
+ "plan_id": "a420659ce8fa",
+ "placed": 24,
+ "standard_pct": 100.0,
+ "customized": 0,
+ "refused": 0,
+ "rejected_proposals": 7,
+ "blocked_apps": {
+  "crm": "VM crm-web-01 could not be placed",
+  "fleet": "VM fleet-web-01 could not be placed",
+  "billing": "depends on blocked app crm",
+  "orders": "depends on blocked app billing",
+  "portal": "depends on blocked app billing"
+ },
+ "over_cap": {},
+ "run_blocked": [],
+ "waves_planned": 3,
+ "mutual_groups": [],
+ "policy_violations": [],
+ "target_network": "",
+ "wave_status": []
+}
+rejected proposals: [('crm-web-01', "no blueprint is valid for this workload: crm-web-01: no blueprint for tier='web' os='windows' ('Microsoft Windows Server 2022 (64-bit)'); refusing to guess"), ('crm-web-02', "no blueprint is valid for this workload: crm-web-02: no blueprint for tier='web' os='windows' ('Microsoft Windows Server 2022 (64-bit)'); refusing to guess"), ('crm-web-03', "no blueprint is valid for this workload: crm-web-03: no blueprint for tier='web' os='windows' ('Microsoft Windows Server 2022 (64-bit)'); refusing to guess"), ('fleet-web-01', "no blueprint is valid for this workload: fleet-web-01: no blueprint for tier='web' os='windows' ('Microsoft Windows Server 2022 (64-bit)'); refusing to guess"), ('fleet-web-02', "no blueprint is valid for this workload: fleet-web-02: no blueprint for tier='web' os='windows' ('Microsoft Windows Server 2022 (64-bit)'); refusing to guess"), ('fleet-web-03', "no blueprint is valid for this workload: fleet-web-03: no blueprint for tier='web' os='windows' ('Microsoft Windows Server 2022 (64-bit)'); refusing to guess"), ('fleet-web-04', "no blueprint is valid for this workload: fleet-web-04: no blueprint for tier='web' os='windows' ('Microsoft Windows Server 2022 (64-bit)'); refusing to guess")]
+
+== 3 Waves == [['audit', 'hr'], ['catalog', 'ledger'], ['claims', 'payments', 'search']]
+faults: process dies after creating ledger-web-01 (wave 2); claims-app-01 fails to provision (wave 3)
+
+== 4 Execute (prod, faults injected) ==
+PROCESS CRASHED: process died after create of ledger-web-01
+
+== 5 Same command, run again after the crash ==
+wave 1 ['audit', 'hr']: SUCCEEDED  [already exists from earlier runs (checked in OCI)]
+wave 2 ['catalog', 'ledger']: SUCCEEDED
+wave 3 ['claims', 'payments', 'search']: FAILED_ROLLED_BACK  [claims-app-01: ocid1.instance.oc1..fake34bf5481c9 entered TERMINATED while waiting for RUNNING: simulated launch failure (work request error)]
+
+== 6 Cause fixed; same command a third time ==
+wave 1 ['audit', 'hr']: SUCCEEDED  [already exists from earlier runs (checked in OCI)]
+wave 2 ['catalog', 'ledger']: SUCCEEDED  [already exists from earlier runs (checked in OCI)]
+wave 3 ['claims', 'payments', 'search']: SUCCEEDED
+
+== Result in (simulated) OCI ==
+instances live: 24 of 24 placed | live resources sharing a name: 0 | approvals journalled: 5 | journal intact: True | 429s seen by limiter: 2

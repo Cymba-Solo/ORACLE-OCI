@@ -1,0 +1,495 @@
+{
+ "tier": "SIMULATED (synthetic estates and adversarial proposals; no OCI)",
+ "discovery_accuracy": [
+  {
+   "seed": 1,
+   "vms": 460,
+   "true_dependencies": 125,
+   "high_conf_dependencies": 124,
+   "high_conf_correct": 124,
+   "high_conf_wrong": 0,
+   "low_conf_for_review": 22,
+   "real_found_any_confidence": 125,
+   "high_conf_precision": 1.0,
+   "recall_all": 1.0,
+   "tier_accuracy": 1.0,
+   "vms_in_pure_groups": 1.0
+  },
+  {
+   "seed": 2,
+   "vms": 459,
+   "true_dependencies": 121,
+   "high_conf_dependencies": 121,
+   "high_conf_correct": 121,
+   "high_conf_wrong": 0,
+   "low_conf_for_review": 22,
+   "real_found_any_confidence": 121,
+   "high_conf_precision": 1.0,
+   "recall_all": 1.0,
+   "tier_accuracy": 1.0,
+   "vms_in_pure_groups": 1.0
+  },
+  {
+   "seed": 3,
+   "vms": 453,
+   "true_dependencies": 99,
+   "high_conf_dependencies": 97,
+   "high_conf_correct": 97,
+   "high_conf_wrong": 0,
+   "low_conf_for_review": 23,
+   "real_found_any_confidence": 98,
+   "high_conf_precision": 1.0,
+   "recall_all": 0.9899,
+   "tier_accuracy": 1.0,
+   "vms_in_pure_groups": 1.0
+  },
+  {
+   "seed": 4,
+   "vms": 412,
+   "true_dependencies": 117,
+   "high_conf_dependencies": 116,
+   "high_conf_correct": 116,
+   "high_conf_wrong": 0,
+   "low_conf_for_review": 20,
+   "real_found_any_confidence": 116,
+   "high_conf_precision": 1.0,
+   "recall_all": 0.9915,
+   "tier_accuracy": 1.0,
+   "vms_in_pure_groups": 1.0
+  },
+  {
+   "seed": 5,
+   "vms": 486,
+   "true_dependencies": 94,
+   "high_conf_dependencies": 92,
+   "high_conf_correct": 92,
+   "high_conf_wrong": 0,
+   "low_conf_for_review": 24,
+   "real_found_any_confidence": 92,
+   "high_conf_precision": 1.0,
+   "recall_all": 0.9787,
+   "tier_accuracy": 1.0,
+   "vms_in_pure_groups": 1.0
+  }
+ ],
+ "renamed_hosts": [
+  {
+   "names": "generic",
+   "renamed_share": 0.0,
+   "seed": 1,
+   "vms": 460,
+   "renamed": 0,
+   "vms_in_mixed_groups": 0,
+   "mixed_share": 0.0,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.1109
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.0,
+   "seed": 2,
+   "vms": 459,
+   "renamed": 0,
+   "vms_in_mixed_groups": 0,
+   "mixed_share": 0.0,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.1242
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.0,
+   "seed": 3,
+   "vms": 453,
+   "renamed": 0,
+   "vms_in_mixed_groups": 0,
+   "mixed_share": 0.0,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.1501
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.0,
+   "seed": 4,
+   "vms": 412,
+   "renamed": 0,
+   "vms_in_mixed_groups": 0,
+   "mixed_share": 0.0,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.1626
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.0,
+   "seed": 5,
+   "vms": 486,
+   "renamed": 0,
+   "vms_in_mixed_groups": 0,
+   "mixed_share": 0.0,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.1317
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.25,
+   "seed": 1,
+   "vms": 460,
+   "renamed": 94,
+   "vms_in_mixed_groups": 39,
+   "mixed_share": 0.0848,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.3217
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.25,
+   "seed": 2,
+   "vms": 459,
+   "renamed": 85,
+   "vms_in_mixed_groups": 44,
+   "mixed_share": 0.0959,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.3181
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.25,
+   "seed": 3,
+   "vms": 453,
+   "renamed": 79,
+   "vms_in_mixed_groups": 36,
+   "mixed_share": 0.0795,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.3002
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.25,
+   "seed": 4,
+   "vms": 412,
+   "renamed": 87,
+   "vms_in_mixed_groups": 56,
+   "mixed_share": 0.1359,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.3665
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.25,
+   "seed": 5,
+   "vms": 486,
+   "renamed": 80,
+   "vms_in_mixed_groups": 42,
+   "mixed_share": 0.0864,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.2819
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.5,
+   "seed": 1,
+   "vms": 460,
+   "renamed": 175,
+   "vms_in_mixed_groups": 138,
+   "mixed_share": 0.3,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.4717
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.5,
+   "seed": 2,
+   "vms": 459,
+   "renamed": 164,
+   "vms_in_mixed_groups": 136,
+   "mixed_share": 0.2963,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.4967
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.5,
+   "seed": 3,
+   "vms": 453,
+   "renamed": 166,
+   "vms_in_mixed_groups": 100,
+   "mixed_share": 0.2208,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.479
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.5,
+   "seed": 4,
+   "vms": 412,
+   "renamed": 157,
+   "vms_in_mixed_groups": 128,
+   "mixed_share": 0.3107,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.5291
+  },
+  {
+   "names": "generic",
+   "renamed_share": 0.5,
+   "seed": 5,
+   "vms": 486,
+   "renamed": 174,
+   "vms_in_mixed_groups": 133,
+   "mixed_share": 0.2737,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.4712
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.25,
+   "seed": 1,
+   "vms": 460,
+   "renamed": 77,
+   "vms_in_mixed_groups": 13,
+   "mixed_share": 0.0283,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.2978
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.25,
+   "seed": 2,
+   "vms": 459,
+   "renamed": 78,
+   "vms_in_mixed_groups": 12,
+   "mixed_share": 0.0261,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.305
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.25,
+   "seed": 3,
+   "vms": 453,
+   "renamed": 83,
+   "vms_in_mixed_groups": 25,
+   "mixed_share": 0.0552,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.3002
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.25,
+   "seed": 4,
+   "vms": 412,
+   "renamed": 76,
+   "vms_in_mixed_groups": 12,
+   "mixed_share": 0.0291,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.3592
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.25,
+   "seed": 5,
+   "vms": 486,
+   "renamed": 82,
+   "vms_in_mixed_groups": 10,
+   "mixed_share": 0.0206,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.3004
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.5,
+   "seed": 1,
+   "vms": 460,
+   "renamed": 168,
+   "vms_in_mixed_groups": 54,
+   "mixed_share": 0.1174,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.4913
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.5,
+   "seed": 2,
+   "vms": 459,
+   "renamed": 181,
+   "vms_in_mixed_groups": 54,
+   "mixed_share": 0.1176,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.5359
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.5,
+   "seed": 3,
+   "vms": 453,
+   "renamed": 172,
+   "vms_in_mixed_groups": 42,
+   "mixed_share": 0.0927,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.4923
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.5,
+   "seed": 4,
+   "vms": 412,
+   "renamed": 165,
+   "vms_in_mixed_groups": 66,
+   "mixed_share": 0.1602,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.5413
+  },
+  {
+   "names": "misleading",
+   "renamed_share": 0.5,
+   "seed": 5,
+   "vms": 486,
+   "renamed": 187,
+   "vms_in_mixed_groups": 49,
+   "mixed_share": 0.1008,
+   "mixed_not_flagged": 0,
+   "flagged_share": 0.5103
+  }
+ ],
+ "guard_fuzz": {
+  "proposals": 17100,
+  "vms_per_round": 171,
+  "rounds": 100,
+  "accepted": 186,
+  "accepted_but_unsafe": 0,
+  "unsafe_examples": [],
+  "guard_errors": 0,
+  "rejections_by_first_reason": {
+   "Bad rationale text": 6291,
+   "Wrong or missing fields": 3538,
+   "Wrong archetype": 2364,
+   "Unknown blueprint": 2266,
+   "Unknown or wrong VM": 1417,
+   "No blueprint for this VM": 431,
+   "Locked field changed": 430,
+   "Wrong value type": 98,
+   "Size out of bounds": 34,
+   "Subnet not allowed": 27,
+   "Shape not allowed": 18
+  }
+ },
+ "network": [
+  {
+   "seed": 1,
+   "vms_placed": 230,
+   "waves": 8,
+   "flows_between_placed_vms": 520,
+   "denied_by_default_security_list": 520,
+   "nsgs": 88,
+   "rules": 86,
+   "cutover_blockers_without_nsgs": 520,
+   "cutover_blockers_with_plan": 0,
+   "hybrid_flows_total": 411,
+   "hybrid_flows_max_in_one_wave": 87
+  },
+  {
+   "seed": 2,
+   "vms_placed": 139,
+   "waves": 5,
+   "flows_between_placed_vms": 208,
+   "denied_by_default_security_list": 208,
+   "nsgs": 57,
+   "rules": 37,
+   "cutover_blockers_without_nsgs": 208,
+   "cutover_blockers_with_plan": 0,
+   "hybrid_flows_total": 173,
+   "hybrid_flows_max_in_one_wave": 78
+  },
+  {
+   "seed": 3,
+   "vms_placed": 390,
+   "waves": 12,
+   "flows_between_placed_vms": 909,
+   "denied_by_default_security_list": 909,
+   "nsgs": 155,
+   "rules": 169,
+   "cutover_blockers_without_nsgs": 909,
+   "cutover_blockers_with_plan": 0,
+   "hybrid_flows_total": 450,
+   "hybrid_flows_max_in_one_wave": 97
+  },
+  {
+   "seed": 4,
+   "vms_placed": 170,
+   "waves": 7,
+   "flows_between_placed_vms": 283,
+   "denied_by_default_security_list": 283,
+   "nsgs": 72,
+   "rules": 51,
+   "cutover_blockers_without_nsgs": 283,
+   "cutover_blockers_with_plan": 0,
+   "hybrid_flows_total": 288,
+   "hybrid_flows_max_in_one_wave": 76
+  },
+  {
+   "seed": 5,
+   "vms_placed": 399,
+   "waves": 10,
+   "flows_between_placed_vms": 904,
+   "denied_by_default_security_list": 904,
+   "nsgs": 149,
+   "rules": 143,
+   "cutover_blockers_without_nsgs": 904,
+   "cutover_blockers_with_plan": 0,
+   "hybrid_flows_total": 514,
+   "hybrid_flows_max_in_one_wave": 92
+  }
+ ],
+ "summary": {
+  "high_conf_precision_range": [
+   1.0,
+   1.0
+  ],
+  "recall_range": [
+   0.9787,
+   1.0
+  ],
+  "tier_accuracy_range": [
+   1.0,
+   1.0
+  ],
+  "vms_in_pure_groups_range": [
+   1.0,
+   1.0
+  ],
+  "mixed_not_flagged_total": 0,
+  "runs_with_any_mixed_group": 20,
+  "runs": 25,
+  "by_scenario": {
+   "generic@0.0": {
+    "mean_mixed_share": 0.0,
+    "mean_flagged_share": 0.1359,
+    "mixed_not_flagged": 0
+   },
+   "generic@0.25": {
+    "mean_mixed_share": 0.0965,
+    "mean_flagged_share": 0.3177,
+    "mixed_not_flagged": 0
+   },
+   "generic@0.5": {
+    "mean_mixed_share": 0.2803,
+    "mean_flagged_share": 0.4895,
+    "mixed_not_flagged": 0
+   },
+   "misleading@0.25": {
+    "mean_mixed_share": 0.0319,
+    "mean_flagged_share": 0.3125,
+    "mixed_not_flagged": 0
+   },
+   "misleading@0.5": {
+    "mean_mixed_share": 0.1177,
+    "mean_flagged_share": 0.5142,
+    "mixed_not_flagged": 0
+   }
+  },
+  "guard": {
+   "proposals": 17100,
+   "accepted": 186,
+   "accepted_but_unsafe": 0,
+   "guard_errors": 0
+  }
+ }
+}

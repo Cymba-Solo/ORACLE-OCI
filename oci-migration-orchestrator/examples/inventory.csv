@@ -1,0 +1,12 @@
+name,app,tier,os,vcpus,memory_gb,depends_on_apps
+core-db-01,core-db,db,Red Hat Enterprise Linux 8 (64-bit),8,64,
+core-db-02,core-db,db,Red Hat Enterprise Linux 8 (64-bit),8,64,
+crm-app-01,crm,app,Red Hat Enterprise Linux 8 (64-bit),4,16,core-db
+crm-app-02,crm,app,Red Hat Enterprise Linux 8 (64-bit),4,16,core-db
+crm-web-01,crm,web,Oracle Linux 8,2,8,core-db
+hr-app-01,hr,app,Microsoft Windows Server 2022 (64-bit),4,32,
+hr-app-02,hr,app,Microsoft Windows Server 2022 (64-bit),3,24,
+portal-web-01,portal,web,Ubuntu Linux (64-bit),2,4,crm
+portal-web-02,portal,web,Ubuntu Linux (64-bit),2,4,crm
+billing-app-01,billing,app,Red Hat Enterprise Linux 8 (64-bit),16,128,core-db
+legacy-01,legacy,app,FreeBSD 13 (64-bit),2,8,

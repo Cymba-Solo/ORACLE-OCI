@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocio"
+version = "1.0.0"
+description = "Repeatable OCI migrations: blueprint factory, dependency-ordered waves, journalled resumable engine, Oracle Cloud Migrations driver"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "J.C. Glover", email = "glover.jwg@gmail.com" }]
+dependencies = []
+
+[project.optional-dependencies]
+# The SDK version every model and method name in this package was checked against.
+oci = ["oci==2.189.0"]
+
+[project.scripts]
+ocio = "ocio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ocio*"]
+
+[tool.setuptools.package-data]
+# The console's page, stylesheet, script and guide: without these an installed `ocio ui` cannot start.
+"ocio.ui" = ["assets/*"]

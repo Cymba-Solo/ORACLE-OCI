@@ -1,0 +1,5 @@
+{
+  "billing-app-01": {"memory_gbs": 192, "_why": "batch close needs headroom (app owner request)"},
+  "core-db-02": {"subnet": "subnet_app", "_why": "replica must sit beside app tier during cutover"},
+  "portal-web-01": {"assign_public_ip": true, "_why": "requested by team; should be refused in prod"}
+}

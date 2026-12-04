@@ -1,0 +1,217 @@
+control (unmodified code): exit 0
+KILLED    locked-field override allowed
+KILLED    missing blueprint defaults to first
+KILLED    sizing rounds down
+KILLED    wave ignores dependencies
+KILLED    overrides not reported
+KILLED    placement mutated by wave build
+KILLED    policy gates skipped
+KILLED    no retry on throttling
+KILLED    4xx retried
+KILLED    no rollback
+KILLED    rollback in creation order
+KILLED    orphans hidden
+KILLED    random retry token (no idempotency)
+KILLED    token ignores rollback generation
+KILLED    resume ignores journal
+KILLED    resume accepts changed workflow
+KILLED    no wait for ready
+KILLED    wait timeout ignored
+KILLED    journal chain not verified
+KILLED    public prod subnet allowed
+KILLED    CIDR overlap allowed
+KILLED    unresolved ref becomes blank
+KILLED    cycle not detected
+KILLED    SDK maps 429 as permanent
+KILLED    dependency loop not grouped
+KILLED    VM cap ignored
+KILLED    solo apps ignored
+KILLED    quota shortfall ignored
+KILLED    unknown quota assumed fine
+KILLED    quota headroom ignored
+KILLED    limiter never backs off
+KILLED    limiter exceeds maximum
+KILLED    engine hides 429 from limiter
+KILLED    infrastructure traffic counted
+KILLED    dependency direction reversed
+KILLED    unreviewed dependencies dropped
+KILLED    external dependencies dropped
+KILLED    unresolved private address read as external
+KILLED    generic names trusted
+KILLED    name groups trusted despite traffic split
+KILLED    split app loses dependencies
+KILLED    inference beats tags
+KILLED    archetype not checked
+KILLED    locked fields allowed
+KILLED    downsizing allowed
+KILLED    bool accepted as int
+KILLED    proposal for another VM accepted
+KILLED    shape type not checked
+KILLED    memory per OCPU not checked
+KILLED    change cap off
+KILLED    prod needs no approval
+KILLED    2x growth needs no approval
+KILLED    approval bypassed
+KILLED    approval not journalled
+KILLED    quota not checked
+KILLED    finished wave re-approved and re-run
+KILLED    resume preflight counts created steps
+KILLED    unfinished run restarted, not resumed
+KILLED    change cap does not stop run
+KILLED    policy violations do not stop --apply
+KILLED    execute without quota allowed
+KILLED    SDK retries left on
+KILLED    404 after our own delete is an error
+KILLED    any 404 read as deleted
+KILLED    409 on delete not retried
+KILLED    transport errors not retried
+KILLED    unmapped image sent to OCI
+KILLED    shape config sent for fixed shapes
+KILLED    DNS label not cleaned
+KILLED    teardown hides failures
+KILLED    rolled-back step still counted as existing
+KILLED    interrupted run resumed with changed inputs
+KILLED    target network reused with changed settings
+KILLED    refused VM does not block its app
+KILLED    blocked app's dependents not blocked
+KILLED    blocked apps still planned
+KILLED    plan id ignores tags
+KILLED    reviewed plan id not enforced
+KILLED    wave policy not checked in dry run
+KILLED    expired retry token re-sent
+KILLED    created resources not tagged with run and step
+KILLED    Flex shape limits not enforced
+KILLED    Flex memory ceiling not enforced
+KILLED    OCM: ambiguous source name matched
+KILLED    OCM: other waves not excluded
+KILLED    OCM: public IP from blueprint ignored
+KILLED    OCM CLI: prod wave applied without approval
+KILLED    OCM CLI: apply without reviewed plan id
+KILLED    VIP members not linked
+KILLED    documentation ranges treated as internal
+KILLED    unresolved destinations not refused
+KILLED    quota error reason dropped
+KILLED    synthetic estate depends on hash seed
+KILLED    interrupted runs looked up by wave name only
+KILLED    skipped VMs not checked in OCI
+KILLED    VM gone from OCI still counted as existing
+KILLED    failed rollback treated as deleted
+KILLED    unexpected errors skip rollback
+KILLED    unconfirmed creates not reported
+KILLED    4xx create reported as possibly existing
+KILLED    teardown ignores unconfirmed creates
+KILLED    dependent wave runs after its dependency failed
+KILLED    static quota never shrinks
+KILLED    plan id ignores bound inputs
+KILLED    plan id ignores availability domain
+KILLED    OCM: includes before excluding
+KILLED    OCM: result not verified
+KILLED    OCM: throttling not retried
+KILLED    OCM: mapping outside the plan accepted
+KILLED    OCM CLI: quota not checked
+KILLED    OCM CLI: approval not journalled
+KILLED    CLI: plan id ignores OCM inputs
+KILLED    CLI: run --apply without plan id
+KILLED    resolve accepts any id
+KILLED    unknown private sources ignored
+KILLED    unresolved sources not refused
+KILLED    VIP traffic credited to one VM
+KILLED    VIP spanning apps not flagged
+KILLED    VIP flow counted once per VM
+KILLED    shared backend merges apps silently
+KILLED    teardown skips resources whose rollback failed
+KILLED    complete teardown leaves the run open
+KILLED    torn-down run treated as interrupted
+KILLED    hand-deleted VM re-sent with its old token
+KILLED    hub caller joins apps
+KILLED    shared caller trusted despite different backends
+KILLED    OCM wave ignores its dependencies
+KILLED    OCM: migrated read from presence alone
+KILLED    OCM: availability domain not verified
+KILLED    OCM: public IP not verified
+KILLED    run dry run exits 0 despite policy violations
+KILLED    13 fault domains not spread
+KILLED    14 Arm sized as x86
+KILLED    15 host capacity retried like any 500
+KILLED    17 unknown AD accepted
+KILLED    18 OCID type not checked
+KILLED    27 burstable allowed in prod
+KILLED    28 NSG rules stateless
+KILLED    30 cutover gate ignores blocked flows
+KILLED    31 NSG rules re-added on every run
+KILLED    31 NSG create without retry token
+TIMEOUT   32 OCM work-request failure ignored
+KILLED    33 OCM update without If-Match
+KILLED    35 OCM asset state not checked
+TIMEOUT   37 repeated page token loops
+KILLED    39 admission refusal ignored
+KILLED    39 network built before admission
+KILLED    39 stale evidence accepted
+KILLED    39 failed check accepted
+KILLED    39 conflicting evidence picked
+KILLED    41 journal lock not taken
+KILLED    43 session region not checked
+KILLED    45 two VMs on one target asset
+KILLED    46 OCM spec replaced not merged
+KILLED    47 rejection without reviewer
+KILLED    48 restore without reviewed id
+KILLED    49 polls never back off
+KILLED    52 edited entry not located
+KILLED    54 memory rounded down
+KILLED    54 bad tier accepted
+KILLED    55 unknown solo app ignored
+KILLED    65 Arm shape falls back to an x86 image
+KILLED    66 misspelt decision section ignored
+KILLED    66 unknown VM in decisions ignored
+KILLED    74 environment spelling unchecked
+KILLED    76 possibly accepted attempt forgotten
+KILLED    79 journal not bound to its target
+KILLED    80 stale private IP kept across subnets
+KILLED    80 VLAN placement kept with a subnet
+TIMEOUT   82 NSG rule listing loops on a repeated token
+KILLED    83 calls inside one app dropped
+KILLED    84 hostnames assigned per wave
+KILLED    85 IPv4-mapped IPv6 not reduced
+KILLED    89 embedded JSON not escaped
+KILLED    93 any Content-Length accepted
+KILLED    94 mutation control assumed passed
+KILLED    95 foreign same-named NSG adopted
+KILLED    95 NSG map written only at the end
+KILLED    96 entry glued to a line without newline
+KILLED    97 non-object journal line accepted
+KILLED    97 append chains to a hash-less entry
+KILLED    98 reads never reload after an edit
+KILLED    99 tags not part of the run hash
+KILLED    100 pre-network admission not journalled
+KILLED    100 pre-network admission always asks wave 1
+KILLED    101 no-etag token reused across calls
+KILLED    102 excluded assets not read for the before-state
+KILLED    103 limits client without the SDK timeout
+KILLED    104 security token key without pass phrase
+KILLED    105 malformed reference passed as text
+KILLED    105 depends_on string split into letters
+KILLED    106 OCPUs ignore memory
+KILLED    107 proposer breaks the memory ratio
+KILLED    108 tier tag case-sensitive
+KILLED    109 unknown listener VMs dropped
+KILLED    109 listener names case-sensitive
+KILLED    110 self-traffic counted as evidence
+KILLED    111 blank required tags accepted
+KILLED    112 IPv6 CIDR passed to subnet_of
+KILLED    113 boolean or float wave binds
+KILLED    113 recorded failed check ignored
+KILLED    113 spaced check names accepted
+KILLED    114 headroom of what is left
+KILLED    115 external_ok without a reviewer
+KILLED    116 shrinking below the source unapproved
+KILLED    117 ambiguous OS string guessed
+
+206/206 detected; 0 survived; control exit 0
+
+How this record was made (raw log of the full run: examples/mutate_full_run.txt):
+  One full run over 207 mutants on the code as delivered caught 204 (202 by a failing test, 2 by timeout).
+  Two survivors were missing tests: 82 (no test for the repeated-token guard) and 102 (the test's OCM stand-in
+  returned full assets from its listing; the SDK's TargetAssetSummary has no user_spec). Each got a test
+  (tune-up 119), and those two mutants were re-run alone on the final code: 82 TIMEOUT (the listing loops), 102 KILLED.
+  One survivor, 98 'handles before the file exists not shared', is equivalent (every read reloads a changed file)
+  and was removed from the set. The suite passed unchanged on the final code (control).

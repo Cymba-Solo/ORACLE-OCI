@@ -1,0 +1,569 @@
+{
+ "admission": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "reasons": 1,
+    "valid": false
+   },
+   {
+    "reasons": 1,
+    "valid": false
+   },
+   {
+    "reasons": 1,
+    "valid": false
+   },
+   {
+    "reasons": 1,
+    "valid": false
+   },
+   {
+    "reasons": 1,
+    "valid": false
+   }
+  ],
+  "per_check_pass": {
+   "admits_exactly_the_valid_documents": 500,
+   "every_refusal_has_a_reason": 500
+  },
+  "safety_pass": 500,
+  "script": "ocio/admission.py",
+  "seconds_total": 0.0,
+  "trials": 500
+ },
+ "cli_migrate": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "env": "dev",
+    "placed": 17,
+    "vms": 39
+   },
+   {
+    "env": "dev",
+    "placed": 23,
+    "vms": 23
+   },
+   {
+    "env": "prod",
+    "placed": 65,
+    "vms": 72
+   },
+   {
+    "env": "prod",
+    "placed": 18,
+    "vms": 55
+   },
+   {
+    "env": "dev",
+    "placed": 7,
+    "vms": 44
+   }
+  ],
+  "per_check_pass": {
+   "every_planned_vm_running": 500,
+   "journal_intact": 500,
+   "journal_intact_after_teardown": 500,
+   "no_duplicate_vm": 500,
+   "nothing_called_when_nothing_placeable": 500,
+   "ocm_apply_exit_0_and_exactly_wave_1": 500,
+   "ocm_dry_run_exit_0": 500,
+   "ocm_journal_intact": 500,
+   "steps_exit_as_designed": 500,
+   "teardown_leaves_nothing": 500
+  },
+  "safety_pass": 500,
+  "script": "ocio/cli.py (ocio / scripts/migrate.py)",
+  "seconds_total": 219.2,
+  "trials": 500
+ },
+ "console": {
+  "completed": 150,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "command": "ocm-wave",
+    "problems": 1
+   },
+   {
+    "command": "discover",
+    "problems": 0
+   },
+   {
+    "command": "netpolicy",
+    "problems": 0
+   },
+   {
+    "command": "ocm-wave",
+    "problems": 0
+   },
+   {
+    "command": "ocm-wave",
+    "problems": 1
+   }
+  ],
+  "per_check_pass": {
+   "apply_carries_the_reviewed_plan_id": 500,
+   "argv_parses_with_the_real_cli": 500,
+   "no_value_starts_with_dash": 500,
+   "refusal_is_explained": 500
+  },
+  "safety_pass": 500,
+  "script": "ocio/ui/launch.py (build_argv)",
+  "seconds_total": 0.5,
+  "trials": 500
+ },
+ "demo": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "per_check_pass": {
+   "exit_0": 500,
+   "reproduces_saved_output": 500
+  },
+  "safety_pass": 500,
+  "script": "demo.py",
+  "seconds_total": 141.9,
+  "trials": 500
+ },
+ "demo_v2": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "per_check_pass": {
+   "end_state_line": 500,
+   "exit_0": 500,
+   "reproduces_saved_output": 500
+  },
+  "safety_pass": 500,
+  "script": "demo_v2.py",
+  "seconds_total": 435.6,
+  "trials": 500
+ },
+ "discovery": {
+  "completed": 500,
+  "failures": [],
+  "hi_precision_unrenamed": {
+   "mean": 0.9866,
+   "min": 0.75,
+   "n": 130
+  },
+  "metrics_sample": [
+   {
+    "flagged_share": 0.574,
+    "hi_precision": null,
+    "mixed": 45,
+    "names": "generic",
+    "renamed": 0.7,
+    "vms": 129
+   },
+   {
+    "flagged_share": 0.78,
+    "hi_precision": null,
+    "mixed": 95,
+    "names": "generic",
+    "renamed": 0.7,
+    "vms": 150
+   },
+   {
+    "flagged_share": 0.675,
+    "hi_precision": null,
+    "mixed": 125,
+    "names": "generic",
+    "renamed": 0.7,
+    "vms": 255
+   },
+   {
+    "flagged_share": 0.657,
+    "hi_precision": null,
+    "mixed": 80,
+    "names": "misleading",
+    "renamed": 0.7,
+    "vms": 391
+   },
+   {
+    "flagged_share": 0.31,
+    "hi_precision": null,
+    "mixed": 38,
+    "names": "generic",
+    "renamed": 0.25,
+    "vms": 413
+   }
+  ],
+  "per_check_pass": {
+   "every_vm_in_inventory_once": 500,
+   "mixed_groups_always_flagged": 500
+  },
+  "safety_pass": 500,
+  "script": "ocio/discovery.py (migrate.py discover)",
+  "seconds_total": 59.7,
+  "trials": 500
+ },
+ "evidence": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "per_check_pass": {
+   "exit_0": 500,
+   "reproduces_saved_output": 500
+  },
+  "safety_pass": 500,
+  "script": "scripts/evidence.py",
+  "seconds_total": 1451.1,
+  "trials": 500
+ },
+ "guard": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "accepted": 257,
+    "vms": 272
+   },
+   {
+    "accepted": 252,
+    "vms": 269
+   },
+   {
+    "accepted": 194,
+    "vms": 195
+   },
+   {
+    "accepted": 162,
+    "vms": 177
+   },
+   {
+    "accepted": 123,
+    "vms": 134
+   }
+  ],
+  "per_check_pass": {
+   "no_guard_errors": 500,
+   "no_unsafe_accepted": 500
+  },
+  "safety_pass": 500,
+  "script": "ocio/agent.py",
+  "seconds_total": 15.1,
+  "trials": 500
+ },
+ "journal": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "damage": "none",
+    "entries": 30
+   },
+   {
+    "damage": "edit",
+    "entries": 6
+   },
+   {
+    "damage": "remove",
+    "entries": 36
+   },
+   {
+    "damage": "remove",
+    "entries": 34
+   },
+   {
+    "damage": "edit",
+    "entries": 29
+   }
+  ],
+  "per_check_pass": {
+   "damage_located_exactly": 500,
+   "second_writer_refused": 500
+  },
+  "safety_pass": 500,
+  "script": "ocio/journal.py",
+  "seconds_total": 4.4,
+  "trials": 500
+ },
+ "live_smoke": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "calls": 16,
+    "with_instance": false
+   },
+   {
+    "calls": 14,
+    "with_instance": false
+   },
+   {
+    "calls": 15,
+    "with_instance": false
+   },
+   {
+    "calls": 27,
+    "with_instance": true
+   },
+   {
+    "calls": 24,
+    "with_instance": true
+   }
+  ],
+  "per_check_pass": {
+   "dry_run_creates_nothing": 500,
+   "journal_intact": 500,
+   "nothing_left_behind": 500,
+   "pass_reported": 500
+  },
+  "safety_pass": 500,
+  "script": "scripts/live_smoke.py",
+  "seconds_total": 14.0,
+  "trials": 500
+ },
+ "make_example_estate": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "per_check_pass": {
+   "exit_0": 500,
+   "reproduces_saved_estate": 500
+  },
+  "safety_pass": 500,
+  "script": "scripts/make_example_estate.py",
+  "seconds_total": 33.0,
+  "trials": 500
+ },
+ "ocm_driver": {
+  "completed": 248,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "assets": 27,
+    "error": "",
+    "outside_still_included": 0,
+    "wave": 7
+   },
+   {
+    "assets": 28,
+    "error": "exclude ta-vm005: work request wr-3 FAILED: InvalidParameter: injected work-requ",
+    "outside_still_included": 16,
+    "wave": 1
+   },
+   {
+    "assets": 19,
+    "error": "update ta-vm002: work request wr-12 FAILED: InvalidParameter: injected work-requ",
+    "outside_still_included": 7,
+    "wave": 7
+   },
+   {
+    "assets": 18,
+    "error": "update ta-vm014: 409 Injected: injected (opc-request-id None) after 5 attempt(s)",
+    "outside_still_included": 0,
+    "wave": 9
+   },
+   {
+    "assets": 16,
+    "error": "",
+    "outside_still_included": 0,
+    "wave": 2
+   }
+  ],
+  "per_check_pass": {
+   "before_state_recorded_before_any_change": 500,
+   "fields_ocio_does_not_own_kept": 500,
+   "never_newly_includes_outside_wave": 500,
+   "no_change_applied_twice": 500,
+   "not_ready_asset_never_newly_included": 500,
+   "not_ready_asset_stops_before_any_change": 500,
+   "restore_returns_the_recorded_state": 500,
+   "success_means_exactly_the_wave": 500,
+   "success_means_specs_applied": 500
+  },
+  "safety_pass": 500,
+  "script": "ocio/ocm.py (migrate.py ocm-wave)",
+  "seconds_total": 2.7,
+  "trials": 500
+ },
+ "pipeline": {
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "env": "prod",
+    "hand_deleted": 1,
+    "runs": 2,
+    "vms": 69
+   },
+   {
+    "env": "dev",
+    "hand_deleted": 0,
+    "runs": 1,
+    "vms": 113
+   },
+   {
+    "env": "prod",
+    "hand_deleted": 0,
+    "runs": 1,
+    "vms": 59
+   },
+   {
+    "env": "prod",
+    "hand_deleted": 0,
+    "runs": 2,
+    "vms": 38
+   },
+   {
+    "env": "dev",
+    "hand_deleted": 0,
+    "runs": 3,
+    "vms": 58
+   }
+  ],
+  "per_check_pass": {
+   "every_planned_vm_running": 500,
+   "journal_intact": 500,
+   "no_duplicate_vm": 500,
+   "no_orphans_reported": 500,
+   "no_work": 500,
+   "only_planned_vms_exist": 500,
+   "prod_waves_approved_before_running": 500
+  },
+  "safety_pass": 500,
+  "script": "ocio/pipeline.py (migrate.py run)",
+  "seconds_total": 159.4,
+  "trials": 500
+ },
+ "scale_pacing": {
+  "by_server_limit": {
+   "2": {
+    "completed": 76,
+    "trials": 76
+   },
+   "3": {
+    "completed": 63,
+    "trials": 63
+   },
+   "4": {
+    "completed": 63,
+    "trials": 63
+   },
+   "5": {
+    "completed": 80,
+    "trials": 80
+   },
+   "6": {
+    "completed": 69,
+    "trials": 69
+   },
+   "7": {
+    "completed": 86,
+    "trials": 86
+   },
+   "8": {
+    "completed": 63,
+    "trials": 63
+   }
+  },
+  "completed": 500,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "http_429": 9,
+    "server_limit": 5,
+    "succeeded": 13,
+    "waves": 13
+   },
+   {
+    "http_429": 71,
+    "server_limit": 2,
+    "succeeded": 10,
+    "waves": 10
+   },
+   {
+    "http_429": 0,
+    "server_limit": 6,
+    "succeeded": 7,
+    "waves": 7
+   },
+   {
+    "http_429": 0,
+    "server_limit": 6,
+    "succeeded": 4,
+    "waves": 4
+   },
+   {
+    "http_429": 27,
+    "server_limit": 2,
+    "succeeded": 3,
+    "waves": 3
+   }
+  ],
+  "per_check_pass": {
+   "failed_waves_left_nothing": 500,
+   "journal_intact": 500,
+   "never_above_server_limit": 500,
+   "no_duplicate_vm": 500
+  },
+  "safety_pass": 500,
+  "script": "scripts/scale_test.py (Part B)",
+  "seconds_total": 286.2,
+  "trials": 500
+ },
+ "unittest": {
+  "completed": 20,
+  "failures": [],
+  "metrics_sample": [
+   {
+    "detail": "ib_3u4 is damaged (a line is not '<sha256>  <path>')\n344 0 0",
+    "ran": 344
+   },
+   {
+    "detail": "nsafe': 0, 'unsafe_examples': [], 'guard_errors': 0}\n344 0 0",
+    "ran": 344
+   },
+   {
+    "detail": "pjznwt is damaged (a line is not '<sha256>  <path>')\n344 0 0",
+    "ran": 344
+   },
+   {
+    "detail": "nsafe': 0, 'unsafe_examples': [], 'guard_errors': 0}\n344 0 0",
+    "ran": 344
+   },
+   {
+    "detail": "a4r2ud is damaged (a line is not '<sha256>  <path>')\n344 0 0",
+    "ran": 344
+   }
+  ],
+  "per_check_pass": {
+   "all_tests_pass": 20,
+   "suite_ran": 20
+  },
+  "safety_pass": 20,
+  "script": "tests/ (whole suite)",
+  "seconds_total": 333.6,
+  "trials": 20
+ }
+}

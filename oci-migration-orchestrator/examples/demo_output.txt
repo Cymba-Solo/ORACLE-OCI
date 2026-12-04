@@ -1,0 +1,46 @@
+== Placement ==
+{
+  "workloads": 9,
+  "standard": 7,
+  "customized": 2,
+  "standard_pct": 77.8,
+  "by_blueprint": {
+    "app-linux@v1": 3,
+    "app-windows@v1": 2,
+    "db-linux@v1": 2,
+    "web-linux@v1": 2
+  },
+  "customizations": [
+    {
+      "workload": "core-db-02",
+      "blueprint": "db-linux@v1",
+      "overrides": {
+        "subnet": "subnet_app"
+      }
+    },
+    {
+      "workload": "billing-app-01",
+      "blueprint": "app-linux@v1",
+      "overrides": {
+        "memory_gbs": 192
+      }
+    }
+  ]
+}
+Refused:
+  - portal-web-01: override of locked field(s) ['assign_public_ip'] in web-linux@v1 (customizable: ['memory_gbs', 'ocpus'])
+  - legacy-01: no blueprint for tier='app' os='unknown' ('FreeBSD 13 (64-bit)'); refusing to guess
+
+== Waves == [['core-db', 'hr'], ['billing', 'crm'], ['portal']]
+
+== Target network == SUCCEEDED
+wave 1 ['core-db', 'hr']: SUCCEEDED
+wave 2 ['billing', 'crm']: PROCESS CRASHED (process died after create of crm-app-02) — resuming from journal
+wave 2 ['billing', 'crm']: SUCCEEDED
+wave 3 ['portal']: FAILED_ROLLED_BACK | rolled back ['portal-web-02'] | portal-web-02: ocid1.instance.oc1..fake7d1d0aa49c entered TERMINATED while waiting for RUNNING: simulated launch failure (work request error)
+
+== Result in (simulated) OCI ==
+live resources: 12
+  ['acme-app', 'acme-db', 'acme-vcn', 'acme-web', 'billing-app-01', 'core-db-01', 'core-db-02', 'crm-app-01', 'crm-app-02', 'crm-web-01', 'hr-app-01', 'hr-app-02']
+live resources sharing a name (duplicates): 0
+journal chain intact: True | simulated seconds spent in backoff/polls: 65.5

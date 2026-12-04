@@ -11,6 +11,14 @@ Independent engineering project by J. C. Glover, systems architect, infrastructu
 - Deployment automation and operational governance
 - Evidence collection and controlled rollback
 
+## Browse the application
+
+- [Application source and setup instructions](oci-migration-orchestrator/README.md)
+- [Python package](oci-migration-orchestrator/ocio/), [tests](oci-migration-orchestrator/tests/), and [runbook](oci-migration-orchestrator/RUNBOOK.md)
+- [Interactive migration guide](repeatable-oci-migrations.html)
+
+The original application archive has been extracted to browsable repository paths. ZIP integrity was checked during publication. Application execution and live tenancy validation have not been performed in this publication session. The original R4 evidence archive remains downloadable below.
+
 ## Available packages
 
 | Package | Description |
